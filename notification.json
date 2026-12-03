@@ -78,22 +78,22 @@
     "music_assistant": {
       "id": "music_assistant",
       "name": "Music Assistant",
-      "version": "2.10.14",
+      "version": "2.10.15",
       "repository": "WOOWTECH/Woow_ha_music_assistant_add_on",
-      "source_sha": "7a8f5764171c0100ba9b3af2a5fd0bcea6f09b4c",
+      "source_sha": "1caf5fa931803d21cd6c6ab335fad848dcbad03f",
       "source_path": "music_assistant",
       "config_file": "config.yaml",
-      "config_sha256": "sha256:0fee2dc1dd0c043cabe70da948e50b2f33c4280e3f3ff3c91544375af9a7c839",
-      "archive_sha256": "sha256:667171fc7d0a3977a86da307dc0e771b5adc826f2a9c3615e625710af3e83a11",
-      "context_fingerprint": "sha256:adaa2406dd89f59f490226fc5c26fba110f72a785e2c80170e0e06f2d590dc0a",
-      "material_fingerprint": "sha256:09bb07d9441016b29ab8313a12d827861e08febbca307e0b2be5642dd922ede4",
+      "config_sha256": "sha256:81025edc3b73d1984365b19f5e96bdf07702d66d893438852c9e1c284ff8a4e9",
+      "archive_sha256": "sha256:9fe608cb843f6b4e8700a6c37d1e8c98b5212af55990c01e7a225d4d9421e772",
+      "context_fingerprint": "sha256:7ebaa7443ce47dad8183e14579bde361918388894ced59fc6f1b25c096fca64c",
+      "material_fingerprint": "sha256:dd1ea5b8c39da8dedac800e076e5757d571b5c05687644a113cbeb2f89f55906",
       "architectures": [
         "amd64",
         "aarch64"
       ],
       "config": {
         "name": "Music Assistant",
-        "version": "2.10.14",
+        "version": "2.10.15",
         "slug": "music_assistant",
         "description": "The Music Assistant server is a free, opensource Media library manager that connects to your streaming services and a wide range of connected speakers.",
         "url": "https://music-assistant.io",
@@ -148,42 +148,42 @@
       "source_build_supported": false,
       "images": {
         "amd64": {
-          "reference": "ghcr.io/woowtech/ha-mirror-ghcr-io-music-assistant-server:2.10.14",
-          "index_digest": "sha256:7a2c25e78ed47ee2752c6b6e0667e561f9c40195dd1f017d0adf20dedb7ad8e0",
-          "digest": "sha256:468995e9eb42e593011fb2153df5b44528a0559cd42803e9d1cb5284c696972a",
-          "source_revision": "a7af18f396439d2557a64c4d192b06c8ea56e6d7"
+          "reference": "ghcr.io/woowtech/ha-mirror-ghcr-io-music-assistant-server:2.10.15",
+          "index_digest": "sha256:cb79972cb4b0ee5bc34430fdfc068d0b28cf839922a5999cb8e22166c9a56cb8",
+          "digest": "sha256:e030f29326d04a93b9c4cc470503505be1c8892f6196438e830f1f85f80ea037",
+          "source_revision": "34a324d2bd8b4d3c27b7998d4d42d665074bf957"
         },
         "aarch64": {
-          "reference": "ghcr.io/woowtech/ha-mirror-ghcr-io-music-assistant-server:2.10.14",
-          "index_digest": "sha256:7a2c25e78ed47ee2752c6b6e0667e561f9c40195dd1f017d0adf20dedb7ad8e0",
-          "digest": "sha256:1dc0281a8bb3be63574661447034f941ec322afc8f019ad3efebdbb84387a45e",
-          "source_revision": "a7af18f396439d2557a64c4d192b06c8ea56e6d7"
+          "reference": "ghcr.io/woowtech/ha-mirror-ghcr-io-music-assistant-server:2.10.15",
+          "index_digest": "sha256:cb79972cb4b0ee5bc34430fdfc068d0b28cf839922a5999cb8e22166c9a56cb8",
+          "digest": "sha256:cb2b4ab828c701b606f603584aa27b75fb7d8898e20d00b8211c36ce1b505d04",
+          "source_revision": "34a324d2bd8b4d3c27b7998d4d42d665074bf957"
         }
       },
       "delivery": "published-image",
       "validation": "manifest+architecture-images+configured-CI",
-      "publisher_run_id": "46103507147",
+      "publisher_run_id": "47022630715",
       "channel": "stable"
     },
     "music_assistant_beta": {
       "id": "music_assistant_beta",
       "name": "Music Assistant (BETA)",
-      "version": "2.11.0b11",
+      "version": "2.11.0b14",
       "repository": "WOOWTECH/Woow_ha_music_assistant_add_on",
-      "source_sha": "7a8f5764171c0100ba9b3af2a5fd0bcea6f09b4c",
+      "source_sha": "1caf5fa931803d21cd6c6ab335fad848dcbad03f",
       "source_path": "music_assistant_beta",
       "config_file": "config.yaml",
-      "config_sha256": "sha256:4c96ffc5a02b243c94a73f648bee6610c75a87f88c6f2092e7f6bf90e83aafd3",
-      "archive_sha256": "sha256:667171fc7d0a3977a86da307dc0e771b5adc826f2a9c3615e625710af3e83a11",
-      "context_fingerprint": "sha256:296ab0d1857548e451a2fe2cfb105ad97148970c22c84138d08b863d73ce1552",
-      "material_fingerprint": "sha256:220dd794b2a3cb0c661ca7ca0249600d49e125f96b51d6ea89dc8e17d84e2902",
+      "config_sha256": "sha256:45256e1d55f4e58f188ca4d9b574145ed35ec6cfea89cdc94cd20c292566c79a",
+      "archive_sha256": "sha256:9fe608cb843f6b4e8700a6c37d1e8c98b5212af55990c01e7a225d4d9421e772",
+      "context_fingerprint": "sha256:07ef73383f272052f07af74ba5a5e3e2ce107e799c69a9a15012aa0d0eb3fade",
+      "material_fingerprint": "sha256:83437a151fee2f3929c56ed91a6097fad230e8e7654893464ee8b777398d6c44",
       "architectures": [
         "amd64",
         "aarch64"
       ],
       "config": {
         "name": "Music Assistant (BETA)",
-        "version": "2.11.0b11",
+        "version": "2.11.0b14",
         "slug": "music_assistant_beta",
         "description": "BETA version of the Music Assistant Server.",
         "url": "https://music-assistant.io",
@@ -234,42 +234,42 @@
       "source_build_supported": false,
       "images": {
         "amd64": {
-          "reference": "ghcr.io/woowtech/ha-mirror-ghcr-io-music-assistant-server:2.11.0b11",
-          "index_digest": "sha256:2acb3ee333cb25266ff10ecec39611a4203c097930920f5adcd48903e610cb71",
-          "digest": "sha256:7f70d2ab60f12c8a774c3b139180ad173ac17a96aebc8c0047e90946aa88bf97",
-          "source_revision": "bff623e03ff2678b4c859fa409bc31053c249acf"
+          "reference": "ghcr.io/woowtech/ha-mirror-ghcr-io-music-assistant-server:2.11.0b14",
+          "index_digest": "sha256:cb3e372e755d3faf488698f9ba5c06818e5e45557d0688920a79bedf52faa9f4",
+          "digest": "sha256:d5209b023d2d79e7cf86108e21625532721b7279bbeb36dbae3cd36ed28718a3",
+          "source_revision": "4d542a5e1b2944e312fcb915bac3dca4a6b0ecc3"
         },
         "aarch64": {
-          "reference": "ghcr.io/woowtech/ha-mirror-ghcr-io-music-assistant-server:2.11.0b11",
-          "index_digest": "sha256:2acb3ee333cb25266ff10ecec39611a4203c097930920f5adcd48903e610cb71",
-          "digest": "sha256:65be3e3ae13ab8647b9da497d8b215919935229c35fc97fe375c4971cf95610a",
-          "source_revision": "bff623e03ff2678b4c859fa409bc31053c249acf"
+          "reference": "ghcr.io/woowtech/ha-mirror-ghcr-io-music-assistant-server:2.11.0b14",
+          "index_digest": "sha256:cb3e372e755d3faf488698f9ba5c06818e5e45557d0688920a79bedf52faa9f4",
+          "digest": "sha256:7117a2f4471ec9d69aa4b836dfe64a5aa073a51befcbd5dbff9f4aa5681cacd6",
+          "source_revision": "4d542a5e1b2944e312fcb915bac3dca4a6b0ecc3"
         }
       },
       "delivery": "published-image",
       "validation": "manifest+architecture-images+configured-CI",
-      "publisher_run_id": "46103507147",
+      "publisher_run_id": "47022630715",
       "channel": "prerelease"
     },
     "music_assistant_dev": {
       "id": "music_assistant_dev",
       "name": "Music Assistant DEV SERVER",
-      "version": "2.11.0.dev2026112703",
+      "version": "2.11.0.dev2026120203",
       "repository": "WOOWTECH/Woow_ha_music_assistant_add_on",
-      "source_sha": "7a8f5764171c0100ba9b3af2a5fd0bcea6f09b4c",
+      "source_sha": "1caf5fa931803d21cd6c6ab335fad848dcbad03f",
       "source_path": "music_assistant_dev",
       "config_file": "config.yaml",
-      "config_sha256": "sha256:7f4a71222c44585cc8ffb185421188788018267b4b379bdec3381923242825a3",
-      "archive_sha256": "sha256:667171fc7d0a3977a86da307dc0e771b5adc826f2a9c3615e625710af3e83a11",
-      "context_fingerprint": "sha256:35f70b4e9495742b1698074aff48b4d943b2e86862738fed2761c03f0d638d67",
-      "material_fingerprint": "sha256:a3b875cd1e628eef2972845d776168b92039167b569d1f02694db7d5c6f05773",
+      "config_sha256": "sha256:1aacc10f15f2e1a3faa9987d043b38baef3b65b4e270d70a90367f1616d9f412",
+      "archive_sha256": "sha256:9fe608cb843f6b4e8700a6c37d1e8c98b5212af55990c01e7a225d4d9421e772",
+      "context_fingerprint": "sha256:dd24b0d6a0f71865882f57ae49603d6e4c4e1eadac5aad64c82b48de60b1680a",
+      "material_fingerprint": "sha256:8d7ecff2b14d31c042689ac458d056b959ed5678efe8d9f8f430fc3681e84924",
       "architectures": [
         "amd64",
         "aarch64"
       ],
       "config": {
         "name": "Music Assistant DEV SERVER",
-        "version": "2.11.0.dev2026112703",
+        "version": "2.11.0.dev2026120203",
         "slug": "music_assistant_dev",
         "description": "Development App for Music Assistant. For developers only.",
         "url": "https://music-assistant.io",
@@ -326,28 +326,28 @@
       "images": {},
       "delivery": "local-source-build",
       "validation": "manifest+source-context+configured-CI (runtime build not certified)",
-      "publisher_run_id": "46103507147",
+      "publisher_run_id": "47022630715",
       "channel": "prerelease"
     },
     "music_assistant_nightly": {
       "id": "music_assistant_nightly",
       "name": "Music Assistant (NIGHTLY)",
-      "version": "2.11.0.dev2026112703",
+      "version": "2.11.0.dev2026120203",
       "repository": "WOOWTECH/Woow_ha_music_assistant_add_on",
-      "source_sha": "7a8f5764171c0100ba9b3af2a5fd0bcea6f09b4c",
+      "source_sha": "1caf5fa931803d21cd6c6ab335fad848dcbad03f",
       "source_path": "music_assistant_nightly",
       "config_file": "config.yaml",
-      "config_sha256": "sha256:2c9c4914fb6404c73c4c887d2cbccdbb2a7051aaf162aae165a29fb6e229611d",
-      "archive_sha256": "sha256:667171fc7d0a3977a86da307dc0e771b5adc826f2a9c3615e625710af3e83a11",
-      "context_fingerprint": "sha256:a25044bb5b6561d6bd9c58c6edca6ff1ded9b3cba6d4372cde23fc35a65f9af0",
-      "material_fingerprint": "sha256:ae2a65b11fd86fa84f578a1f738e71b9c6d247bc7d0ee29629ea1f3a5048c4ed",
+      "config_sha256": "sha256:afe18a56c971417310b0aeb1e12c9a31f14bd1cdd0039ce712e9b1c1637823be",
+      "archive_sha256": "sha256:9fe608cb843f6b4e8700a6c37d1e8c98b5212af55990c01e7a225d4d9421e772",
+      "context_fingerprint": "sha256:6c2683d03d906af4e9cb2214b00a0ffacd30838cdd621ddb6b20c248f2ac90a1",
+      "material_fingerprint": "sha256:94f7670625b44849c9a4ab87373d23f6716e613acac29ba2ae6d21df338059c3",
       "architectures": [
         "amd64",
         "aarch64"
       ],
       "config": {
         "name": "Music Assistant (NIGHTLY)",
-        "version": "2.11.0.dev2026112703",
+        "version": "2.11.0.dev2026120203",
         "slug": "music_assistant_nightly",
         "description": "NIGHTLY version of Music Assistant. Install this version if you want to keep up with the latest bleeding edge development of Music Assistant! Use it at your own risk, it might not be recommended for daily/production use because it can be unstable.",
         "url": "https://music-assistant.io",
@@ -397,21 +397,21 @@
       "source_build_supported": false,
       "images": {
         "amd64": {
-          "reference": "ghcr.io/woowtech/ha-mirror-ghcr-io-music-assistant-server:2.11.0.dev2026112703",
-          "index_digest": "sha256:9126234d31dfe7e3f904b15dc99452c9665cd33c79b180b1466633ec06969656",
-          "digest": "sha256:9e27aedc1c4c9f1e4e906873a4c6d7faea0c4c1726164bc8c9556cc9b5538507",
-          "source_revision": "53e80354415844f5cefe0f2383b7361aca9ef149"
+          "reference": "ghcr.io/woowtech/ha-mirror-ghcr-io-music-assistant-server:2.11.0.dev2026120203",
+          "index_digest": "sha256:9ba50004d9c7a0a3ddbdc159b2d776518aeb74e618c2b15cc0f5acd47438cf5a",
+          "digest": "sha256:a807a30ece4a7801b9eb8f75f78f131fc3253ba953cc828d046656fbec8ce42b",
+          "source_revision": "2821847c4ce5c8cb9a2536997840653214aca9b4"
         },
         "aarch64": {
-          "reference": "ghcr.io/woowtech/ha-mirror-ghcr-io-music-assistant-server:2.11.0.dev2026112703",
-          "index_digest": "sha256:9126234d31dfe7e3f904b15dc99452c9665cd33c79b180b1466633ec06969656",
-          "digest": "sha256:6a285dba0c26a2d6b91f172103af4419f6bf4fe8d9e78281ed06701d907c93cd",
-          "source_revision": "53e80354415844f5cefe0f2383b7361aca9ef149"
+          "reference": "ghcr.io/woowtech/ha-mirror-ghcr-io-music-assistant-server:2.11.0.dev2026120203",
+          "index_digest": "sha256:9ba50004d9c7a0a3ddbdc159b2d776518aeb74e618c2b15cc0f5acd47438cf5a",
+          "digest": "sha256:4bfad660190ab995c9edb6d4946ea308b0307bb776d48c0b57676ce2922972b8",
+          "source_revision": "2821847c4ce5c8cb9a2536997840653214aca9b4"
         }
       },
       "delivery": "published-image",
       "validation": "manifest+architecture-images+configured-CI",
-      "publisher_run_id": "46103507147",
+      "publisher_run_id": "47022630715",
       "channel": "prerelease"
     },
     "netease_cloud_music_api": {
