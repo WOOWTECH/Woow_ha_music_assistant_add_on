@@ -9,7 +9,7 @@
       "name": "Local Audio",
       "upstream_image": "ghcr.io/music-assistant/local-audio-addon",
       "new_image": "ghcr.io/woowtech/ha-mirror-ghcr-io-music-assistant-local-audio-addon",
-      "version": "0.3.3",
+      "version": "0.3.4",
       "arches": [
         "aarch64",
         "amd64"
@@ -35,7 +35,7 @@
       "name": "Music Assistant (BETA)",
       "upstream_image": "ghcr.io/music-assistant/server",
       "new_image": "ghcr.io/woowtech/ha-mirror-ghcr-io-music-assistant-server",
-      "version": "2.11.0rc2",
+      "version": "2.11.0rc3",
       "arches": [
         "aarch64",
         "amd64"
@@ -48,7 +48,7 @@
       "name": "Music Assistant (NIGHTLY)",
       "upstream_image": "ghcr.io/music-assistant/server",
       "new_image": "ghcr.io/woowtech/ha-mirror-ghcr-io-music-assistant-server",
-      "version": "2.11.0.dev2026120503",
+      "version": "2.11.0.dev2026120603",
       "arches": [
         "aarch64",
         "amd64"
