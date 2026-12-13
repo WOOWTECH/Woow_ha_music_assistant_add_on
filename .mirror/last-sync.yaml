@@ -1,5 +1,5 @@
-last_sync: 2026-12-12T03:28:46Z
+last_sync: 2026-12-13T03:31:06Z
 upstream_url: https://github.com/music-assistant/home-assistant-addon
 upstream_branch: main
-upstream_commit: 92bed2deba73706b0ee3402ab2f2ab28c1e1ee1f
+upstream_commit: 0ec5f08f6edd1c7cb387815467601c04998f1a76
 mirror_image_prefix: ghcr.io/woowtech/ha-mirror-
