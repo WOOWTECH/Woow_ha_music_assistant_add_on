@@ -1,3 +1,100 @@
+# [2.11.0.dev2026121515] - 15.12.2026
+
+## 📦 Nightly Release
+
+_Changes since [2.11.0.dev2026121503](https://github.com/music-assistant/server/releases/tag/2.11.0.dev2026121503)_
+
+### 🐛 Bugfixes
+
+- Play Apple Music library songs whose catalog version was replaced (by @MarvinSchenkel in #8904)
+- Fix live rewind for stations with different service IDs (by @kieranhogg in #9003)
+- Fix AI DJ breaks airing too often after the queue changes (by @MarvinSchenkel in #9014)
+- Remove the empty Plex Connect divider label from the translation source (by @anatosun in #9015)
+
+### 🎨 Frontend Changes
+
+- Stop the Music Quiz setup summary values competing with the Change buttons (by @stvncode in [#3649](https://github.com/music-assistant/frontend/pull/3649))
+- Remove the rank numbers from an artist's top tracks (by @stvncode in [#3648](https://github.com/music-assistant/frontend/pull/3648))
+- Show the queue's sources as a compact header row instead of pills (by @stvncode in [#3640](https://github.com/music-assistant/frontend/pull/3640))
+- Open the buffered queue item info on tap (by @MarvinSchenkel in [#3645](https://github.com/music-assistant/frontend/pull/3645))
+- Add a noteworthy-change label for the release blog post (by @MarvinSchenkel in [#3646](https://github.com/music-assistant/frontend/pull/3646))
+
+### 🧰 Maintenance and dependency bumps
+
+<details>
+<summary>4 changes</summary>
+
+- Bump actions/checkout from 7.0.0 to 7.0.1 (by @dependabot[bot] in #9001)
+- Show the formats a DLNA speaker supports in the logs and diagnostics (by @marcelveldt in #9005)
+- Bump ya-passport-auth to 2.2.1 and drop [ma] extra across Yandex providers (by @trudenboy in #9012)
+- Add a noteworthy-change label for the release blog post (by @MarvinSchenkel in #9013)
+
+</details>
+
+## :bow: Thanks to our contributors
+
+Special thanks to the following contributors who helped with this release:
+
+@MarvinSchenkel, @anatosun, @kieranhogg, @marcelveldt, @stvncode, @trudenboy
+
+
+# [2.11.0.dev2026121503] - 15.12.2026
+
+## 📦 Nightly Release
+
+_Changes since [2.11.0.dev2026121403](https://github.com/music-assistant/server/releases/tag/2.11.0.dev2026121403)_
+
+### 🚀 Features and enhancements
+
+- Update Yandex Music provider to v3.9.1: My Waves and Music Catalog browse hubs (by @trudenboy in #8911)
+
+### 🐛 Bugfixes
+
+- Update Yandex Music Connect (Ynison) provider to v4.6.7: fix repeated wave tracks and reuse Rotor batches (by @trudenboy in #8907)
+- Don't add this server's own AirPlay Receiver as a player while the host's addresses change (by @mariusdkm in #8961)
+- Play every track of an album that is not in your library (by @OzGav in #8993)
+- Fix rejected Airplay mDNS updates on Class B networks (by @BartoszKaszewczuk in #8996)
+- Show the track version in the title sent to speakers (by @marcelveldt in #8997)
+- Count the last track of a queue as played in flow mode (by @MarvinSchenkel in #8999)
+- Keep a playlist in the Endless Mix header while its songs are still coming (by @marcelveldt in #9006)
+- Start a radio station on Sonos without opening it twice (by @marcelveldt in #9007)
+- Fix multi-file audiobooks in Local files showing up more than once (by @marcelveldt in #9008)
+
+### 🎨 Frontend Changes
+
+- Show what's new in the Marketplace details of a community provider (by @marcelveldt in [#3638](https://github.com/music-assistant/frontend/pull/3638))
+- Move music to another player straight from the player list (by @marcelveldt in [#3637](https://github.com/music-assistant/frontend/pull/3637))
+- Offer to move or join the music playing on another player (by @marcelveldt in [#3636](https://github.com/music-assistant/frontend/pull/3636))
+- Reload an outdated tab when a page no longer loads after an update (by @balloobbot in [#3610](https://github.com/music-assistant/frontend/pull/3610))
+- Keep toasts above the player bar on desktop (by @marcelveldt in [#3641](https://github.com/music-assistant/frontend/pull/3641))
+- Show the track version in the queue (by @marcelveldt in [#3635](https://github.com/music-assistant/frontend/pull/3635))
+- Use one rule for who can join a player's group (by @marcelveldt in [#3639](https://github.com/music-assistant/frontend/pull/3639))
+
+### 🧰 Maintenance and dependency bumps
+
+<details>
+<summary>10 changes</summary>
+
+- Bump aiohttp from 3.14.4 to 3.14.5 (by @chemelli74 in #8912)
+- Restore QQ Music provider to the server (by @duanyudan86 in #8921)
+- Bump yoto-api from 4.6.0 to 4.6.1 (by @dependabot[bot] in #8967)
+- Bump mashumaro from 3.22 to 3.23 (by @dependabot[bot] in #8968)
+- Bump alexapy from 1.40.0 to 1.40.1 (by @dependabot[bot] in #8969)
+- Bump async-upnp-client from 0.49.0 to 0.49.1 (by @dependabot[bot] in #8970)
+- Pin the remote access library to a fixed commit (by @marcelveldt in #8995)
+- Fix playing on an Apple TV right after Music Assistant starts (by @marcelveldt in #8998)
+- Reduce CPU use during Sendspin group playback (by @maximmaxim345 in #9000)
+- Test that a Sendspin device's buttons are not handled as the user who connected it (by @marcelveldt in #9002)
+
+</details>
+
+## :bow: Thanks to our contributors
+
+Special thanks to the following contributors who helped with this release:
+
+@BartoszKaszewczuk, @MarvinSchenkel, @OzGav, @balloobbot, @chemelli74, @duanyudan86, @marcelveldt, @mariusdkm, @maximmaxim345, @trudenboy
+
+
 # [2.11.0.dev2026121403] - 14.12.2026
 
 ## 📦 Nightly Release
@@ -59,102 +156,3 @@ _Changes since [2.11.0.dev2026121303](https://github.com/music-assistant/server/
 Special thanks to the following contributors who helped with this release:
 
 @balloobbot, @marcelveldt
-
-
-# [2.11.0.dev2026121303] - 13.12.2026
-
-## 📦 Nightly Release
-
-_Changes since [2.11.0.dev2026121203](https://github.com/music-assistant/server/releases/tag/2.11.0.dev2026121203)_
-
-### 🚀 Features and enhancements
-
-- Add missing player information to ListenBrainz scrobble reports (by @Tommatheussen in #8899)
-- Turn Autoplay on by default (by @marcelveldt in #8917)
-- Show fewer recommendation rows on the home screen by default (by @marcelveldt in #8918)
-- Play the tracks you add before the Autoplay tracks (by @marcelveldt in #8929)
-
-### 🐛 Bugfixes
-
-- Guard the Home Assistant username auto-link (by @apophisnow in #7871)
-- Alexa: let alexapy restore the saved Amazon session (by @arno0392 in #8890)
-- Keep an album's details when one of its tracks is refreshed (by @OzGav in #8893)
-- Match a combined artist credit to a track's separate artists (by @ryanmac8 in #8909)
-- Avoid unnecessary Audible license requests when saving progress (by @ProjectProcrastinator in #8923)
-- Prefer a library copy when resuming an audiobook (by @ProjectProcrastinator in #8927)
-- Fix short gaps in Sendspin groups at the start of Spotify playback (by @marcelveldt in #8930)
-- Keep audio flowing at crossfades into Spotify tracks (by @marcelveldt in #8931)
-- Show album and track versions even when one music service fails (by @marcelveldt in #8935)
-- Don't drop AirPlay speakers that are still on the network (by @marcelveldt in #8936)
-- Fix slow artists list with the Album Artist filter (by @marcelveldt in #8937)
-- Start an Endless Mix right away while a music service is rate limited (by @marcelveldt in #8938)
-- Keep library views fast after a big sync or an unclean shutdown (by @marcelveldt in #8939)
-- Fill in the release year for tracks already in your playlists (by @marcelveldt in #8947)
-
-### 🎨 Frontend Changes
-
-- Show Autoplay tracks in their own section below the queue (by @marcelveldt in [#3621](https://github.com/music-assistant/frontend/pull/3621))
-- Show the release year column on narrower screens (by @marcelveldt in [#3623](https://github.com/music-assistant/frontend/pull/3623))
-
-### 🧰 Maintenance and dependency bumps
-
-<details>
-<summary>13 changes</summary>
-
-- Update NetEase Cloud Music provider maintainers (by @duanyudan86 in #8920)
-- Share new Music Assistant playlists with all users by default (by @marcelveldt in #8928)
-- Recognise more doorbell and notification clips as sound effects (by @marcelveldt in #8933)
-- Clearer description for the artist play order setting (by @marcelveldt in #8940)
-- Don't run AirPlay remote control commands as the user who started playback (by @marcelveldt in #8941)
-- Open the Music Assistant app from an iPhone's AirPlay widget (by @marcelveldt in #8943)
-- Fix WiiM showing as paused after stopping Chromecast playback (by @marcelveldt in #8944)
-- Update airplay-cli to v0.5.27 (by @musicassistant-bot[bot] in #8945)
-- Let AirPlay speakers join a playing group sooner (by @marcelveldt in #8949)
-- Don't run background work as the user who triggered it (by @marcelveldt in #8951)
-- Don't run commands from Snapcast, Sonos, Samsung WAM and MPD players as the user who connected them (by @marcelveldt in #8952)
-- Clearer help texts for the power control and play media override settings (by @marcelveldt in #8954)
-- Keep cached artwork for unchanged local files during a full re-read (by @OzGav in #8956)
-
-</details>
-
-## :bow: Thanks to our contributors
-
-Special thanks to the following contributors who helped with this release:
-
-@OzGav, @ProjectProcrastinator, @Tommatheussen, @apophisnow, @arno0392, @duanyudan86, @marcelveldt, @ryanmac8
-
-
-# [2.11.0.dev2026121203] - 12.12.2026
-
-## 📦 Nightly Release
-
-_Changes since [2.11.0.dev2026121103](https://github.com/music-assistant/server/releases/tag/2.11.0.dev2026121103)_
-
-### 🐛 Bugfixes
-
-- Link album tracks added after the album was matched on MusicBrainz (by @OzGav in #8768)
-- Keep live radio now-playing info up to date on Sonos S1 (by @MarvinSchenkel in #8878)
-- Update Yandex Music provider to v3.8.31: UGC similar artists and ID3v2 seek fixes (by @trudenboy in #8897)
-
-### 🎨 Frontend Changes
-
-- Show the sources of playlist tracks as an optional column (by @marcelveldt in [#3619](https://github.com/music-assistant/frontend/pull/3619))
-
-### 🧰 Maintenance and dependency bumps
-
-<details>
-<summary>5 changes</summary>
-
-- Bring an AirPlay stereo pair back into its group after a short dropout (by @marcelveldt in #8898)
-- Faster seek and skip on AirPlay speakers in a Sendspin group (by @marcelveldt in #8906)
-- Update airplay-cli to v0.5.25 (by @musicassistant-bot[bot] in #8914)
-- Hide the Spotify recently played rows on the home screen by default (by @marcelveldt in #8915)
-- Update the Hue Entertainment library to 0.6.2 (by @marcelveldt in #8916)
-
-</details>
-
-## :bow: Thanks to our contributors
-
-Special thanks to the following contributors who helped with this release:
-
-@MarvinSchenkel, @OzGav, @marcelveldt, @trudenboy
