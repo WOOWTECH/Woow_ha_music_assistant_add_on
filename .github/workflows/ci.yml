@@ -1,0 +1,102 @@
+name: CI
+
+# Mirror add-on CI (WOOW pipeline component-updates/396, Q604): for the add-on the App Store ships from this
+# mirror (music_assistant):
+# - config.yaml check;
+# - digest check: for each shipped architecture (amd64, aarch64) the WOOW mirror image of the config.yaml version
+#   serves the same image manifest as upstream;
+# - start smoke test of the mirrored amd64 image under the App Store's mock Supervisor and the
+#   Store's test HA Core (the Store registry sets upgrade_comparison.ha_core for it): it must
+#   start as the upgrade test judges it, its upgrade-check hooks must pass, and its log up to the end of the start
+#   must have no error line.
+#
+# The helper scripts live in .github/ci/ because mirror-sync rebuilds the tree from upstream and keeps only
+# .github, .mirror and a few root files. This workflow adds checks only: mirror-sync, image-mirror, the upgrade
+# comparison and the Release are unchanged. It also runs every day after mirror-sync (03:17 UTC) so the day's
+# mirror is checked even when the bot's push does not start workflows. Per Q598 the jobs become required checks
+# only after a week of stable runs.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '45 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  ADDON: music_assistant
+  # The Store tooling the smoke test runs under (mock Supervisor, option and probe rules), at a fixed commit.
+  STORE_TOOLING_SHA: d22dfcdad6d39d19c5014d04bf5ff3ffdefe0b39
+
+jobs:
+  config:
+    name: config.yaml check
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - run: python -m pip install --quiet PyYAML==6.0.3
+      - run: python .github/ci/check_addon_config.py "${ADDON}"
+
+  digest:
+    name: Mirror digest check
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - run: python -m pip install --quiet PyYAML==6.0.3
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+      - run: python .github/ci/mirror_digest.py "${ADDON}"
+
+  smoke:
+    name: Start smoke test (amd64)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check out the Store tooling
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: WOOWTECH/Woow_HA_App_Store
+          ref: ${{ env.STORE_TOOLING_SHA }}
+          path: store
+          sparse-checkout: .addon-sync
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - run: python -m pip install --quiet -r store/.addon-sync/requirements.txt
+      - name: Start the mirrored image, run its upgrade-check hooks and read its log
+        run: |
+          set -euo pipefail
+          image="$(python -c 'import sys, yaml; c = yaml.safe_load(open(sys.argv[1])); print(c["image"].replace("{arch}", "amd64") + ":" + str(c["version"]))' "${ADDON}/config.yaml")"
+          docker pull --quiet --platform linux/amd64 "${image}"
+          python .github/ci/addon_smoke.py --tooling store/.addon-sync --addon-dir "${ADDON}" --image "${image}" --ha-core --hooks --log addon.log
+      - name: Keep the log
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: smoke-log
+          path: addon.log
+          if-no-files-found: ignore
+          retention-days: 14
